@@ -46,21 +46,22 @@
         <a href="#versions">版本更新紀錄</a>
         <a href="#troubleshooting">常見問題</a>
       </nav>
-      <a class="install-guide-link" href="install/">安裝圖解教學</a>
+      <a class="install-guide-link" href="install/index.html">安裝圖解教學</a>
       <p class="offline-badge">可離線開啟</p>
     </aside>
 
     <main id="manual-content" tabindex="-1">
       <section class="manual-hero manual-section" id="start" data-keywords="開始 登入 初始化 安裝 學校 管理員 護理師">
         <p class="eyebrow">校園健康中心工作手冊</p>
-        <h1>學生健康資訊系統操作手冊</h1>
+        <h1>學生健康資訊系統操作手冊</h1><p>新 UI 支援多人傷病佇列、通報帶入、追蹤結案與報表補登。佇列僅暫存於本頁，離開前請儲存草稿。</p><p>初始設定與學生名冊匯入支援最大 50 MB 的 Excel 原檔，CSV 上限為 10 MB。</p>
+        <h2>1.3.90　切換工作介面</h2><p>首次登入預設使用經典 UI。使用者可在頂部工具列選擇「新 UI BETA」。管理員可到「系統管理 → 學校基本設定 → 全域介面設定」停用或重新啟用，約 15 秒內同步。停用期間全員使用經典 UI，重新啟用後恢復各帳號在原瀏覽器的偏好。</p><p>切換前先儲存正在編輯的內容。工具列的「舒適」與「集中」可獨立調整。學生基本資料會先列出班級，點選班級或搜尋後顯示名單。封存畢業生前請核對學期、年級和人數，再勾選確認。名冊匯入紀錄顯示最近一次完成的匯入，具有稽核權限者可查看歷次操作。</p>
         <p class="lead">依護理師實際工作順序整理，涵蓋學生查詢、傷病登錄、追蹤、報表、資料匯入、備份與系統更新。</p>
         <div class="hero-status">
           <span>適用版本：1.3 系列（功能依安裝版本而異）</span>
-          <span>更新日期：2026-09-26</span>
+          <span>更新日期：2026-12-29</span>
           <span>圖片：已移除或遮蔽個資</span>
         </div>
-        <p><a class="hero-guide-link" href="install/">第一次安裝？開啟完整安裝圖解教學</a></p>
+        <p><a class="hero-guide-link" href="install/index.html">第一次安裝？開啟完整安裝圖解教學</a></p>
         <p class="developer-credit">開發者：桃園市青溪國小 黃志豪</p>
       </section>
 
@@ -96,22 +97,39 @@
 
       <section class="manual-section" id="students" data-keywords="學生 學籍 年級 班級 座號 搜尋 畢業 封存 轉出 轉入">
         <div class="section-title"><span>03</span><div><p>學生與學籍</p><h2>學生查詢與學期編班</h2></div></div>
-        <p>先選年級，再選班級與座號；也可以直接輸入姓名或學號。點選學生後，詳細資料會移到畫面可見位置，避免拉到頁面最下方。</p>
+        <p>先選年級，再選班級與座號；也可以直接輸入姓名或學號。查找轉出、畢業或封存學生時勾選「搜尋全部學期（含轉出／封存）」。完整身分證或居留證號請使用專用隱藏輸入欄精確查詢，不會放進網址。點選學生後可查看其最近編班學期與狀態。</p>
         <figure class="screen-figure compact">
           <img src="assets/screenshots/02-student-filters.png" alt="學生基本資料的年級、班級與座號篩選器，學生名單已裁除">
           <figcaption>截圖只保留篩選控制；學生姓名、學號與生日清單未收錄在手冊中。</figcaption>
         </figure>
         <div class="two-column">
-          <article><h3>學期名冊</h3><ul><li>每學期重新匯入完整名冊。</li><li>身分證或居留證號作為學生主檔識別。</li><li>學號、班級與座號可隨學期更新。</li></ul></article>
+          <article><h3>學期名冊</h3><ul><li>每學期重新匯入完整名冊。</li><li>新增學生若學號、身分證字號或在學座號重複，表單會指出原因；先搜尋歷年資料核對，不要重複新增。</li><li>身分證或居留證號作為學生主檔識別；學號、班級與座號可隨學期更新。</li></ul></article>
           <article><h3>轉出與畢業</h3><ul><li>新名冊未出現者先交由護理人員確認。</li><li>轉出或畢業採封存，不刪除健康歷史。</li><li>學生轉回時可重新啟用並加入新班級。</li></ul></article>
         </div>
       </section>
 
       <section class="manual-section" id="injury" data-keywords="傷病 登錄 快速 班級座號 部位 外傷 內科 處置 草稿 通知單 歷史 修改">
         <div class="section-title"><span>04</span><div><p>健康中心核心流程</p><h2>傷病登錄與歷史修訂</h2></div></div>
+        <h3>查班級或找學生</h3>
+        <p>先核對頂部的學期。全域搜尋、學生基本資料、傷病登錄及傳染病通報都能使用以下輸入方式。</p>
+        <ul><li>輸入 <strong>301</strong>、3年1班或三年一班，依座號查看全班名單。</li>
+        <li>輸入 <strong>30104</strong> 查三年一班 4 號。若該座號沒有在學學生，請核對學期及名冊。也可以輸入部分姓名或完整學號。</li>
+        <li>同名或學號與座號代碼重疊時，請依班級、座號及姓名選擇。班級查詢只涵蓋帳號授權範圍。若查詢失敗請重試，權限不足請洽管理員。</li></ul>
+        <p><strong>頂部全域搜尋（經典 UI 與新 UI BETA）</strong></p><p>輸入 505 或五年五班，再按 Enter 或點放大鏡，有傷病登錄權限時會直接開啟傷病登錄的班級名單。要查五年五班 1 號，請一次輸完 50501 再送出。唯一符合時直接開啟該生的傷病登錄表單。僅有學生查閱權限時會開啟學生基本資料。若代碼和學號對應不同學生，請先核對身分。新 UI BETA 使用姓名或學號搜尋時，結果會列在搜尋欄下方。點「健康檔案」查看學生資料，或點「新增傷病」開始登錄。用 ↑、↓ 移動，Enter 開啟選取項目的傷病登錄，沒有新增權限時開啟健康檔案。Esc 關閉。經典 UI 輸入後按 Enter，多筆結果從視窗選擇。</p>
+        <h3>經典 UI　單頁選班與多欄名單</h3>
+        <p>開啟「傷病登錄」，從「全部班級」、快速選班或最近使用的班級選一班。名單依座號排列，隨視窗寬度自動換行。直接點選座號與姓名即可進入經典表單，核對學生後再填寫並按「完成傷病紀錄」。也可依序選年級、班級和學生，或使用「完整學生搜尋」。</p>
+        <h3>新 UI BETA　連續登錄同班學生</h3>
+        <ol><li>在「傷病登錄」輸入五碼，唯一符合的班級座號會自動帶入。「全部班級」、年級、班級和座號姓名同時顯示。可依序選年級、班級和學生，也可直接點下方「快速選班」或最近班級，再點上方名單的座號與姓名。</li>
+        <li>核對姓名、座號與健康注意事項，填寫事件、評估和處置。選錯人時按「更換學生」。若有未儲存內容，取消可保留輸入。</li>
+        <li>按「儲存並登錄下一位」，成功後回到同班名單。點下一位學生，確認新表單已清空。最後一位按「儲存並結束」。儲存失敗時請保留畫面，依錯誤提示修正後再試。</li></ol>
+        <div class="callout info"><strong>重新選擇學生（兩種介面）</strong><span>再點側邊欄「傷病登錄」可回到選擇畫面。確認捨棄會清除未儲存內容。若正在儲存請先等候完成。</span></div>
+        <div class="callout info"><strong>發生地點</strong><span>只需填寫這一次的地點時，選「其他」並在「其他地點（必填）」輸入實際位置。若要保留常用地點，按地標加號圖示旁的「新增地點」，輸入名稱後按「新增地點」，再按「完成」。</span></div>
+        <div class="callout info"><strong>經典介面連續登錄</strong><span>新增傷病紀錄時，按「儲存並登錄下一位」或 Ctrl + Enter。儲存成功後會回到同班名單，可點選學生或直接輸入搜尋條件。若要繼續為同一位學生登錄，請按「完成傷病紀錄」。</span></div>
+        <div class="callout info"><strong>新 UI 傷病登錄與釘選工具（1.3.94）</strong><span>選錯學生時按「取消選生」回到搜尋框。若已填寫，確認後只捨棄這位學生的未儲存內容。要保留草稿請選「下一位」。部位、外傷、內科、處置、生命徵象與備註均直接顯示。按側欄功能旁的圖釘可釘選或取消釘選，設定依帳號保存。</span></div>
+        <div class="callout info"><strong>舒適／集中版面（1.3.77 起）</strong><span>右上角可自行切換「舒適」或「集中」；文字大小仍可獨立調整，因此也能使用大字搭配集中版。版面偏好依登入帳號記住，切換時保留未儲存的表單內容。1.3.80 起，集中版移除未選項目前的空方框，選項依文字寬度排列，並縮小欄位、分類與操作區間距；字級保持獨立。經典 UI 會保留快速搜尋區。新 UI BETA 選定學生後會收合搜尋區。</span></div>
         <figure class="screen-figure">
-          <img src="assets/screenshots/03-injury-quick-search.png" alt="傷病登錄快速選擇學生區，可輸入五碼班級座號或分別選擇年級、班級、座號；學生資料已遮蔽">
-          <figcaption>可輸入五碼班級座號，例如 30104 代表 3 年 1 班 4 號，也可分別選擇年級、班級與座號。</figcaption>
+          <img src="assets/screenshots/03-classic-roster.png" alt="經典 UI 傷病登錄的班級選單及多欄學生名單">
+          <figcaption>經典 UI 選班後點選學生，或直接輸入 30104 選擇三年一班 4 號。圖中為測試資料。</figcaption>
         </figure>
         <ol class="steps">
           <li><strong>選擇學生</strong><span>使用班級座號、姓名或學號搜尋；確認同頁的家庭聯絡與健康提醒。</span></li>
@@ -122,11 +140,12 @@
         </ol>
         <div class="callout info"><strong>修改紀錄</strong><span>在「傷病紀錄查詢」選擇一筆紀錄並按修訂，系統會回到原傷病登錄頁帶入原資料。健康資料不直接刪除，只能修訂或作廢。</span></div>
         <div class="callout info"><strong>傳染病通報與列印</strong><span>在「傳染病通報」完成手動登錄、Excel 匯入或 Google 試算表同步後，於紀錄右側按列印圖示。可切換青溪國小版、光明國小版及衛生局版；輸入本人密碼後才會顯示身分證、地址及家長電話。確認預覽內容後按「列印／另存 PDF」。每次建立預覽都會留下稽核紀錄。</span></div>
+        <div class="callout info"><strong>表單家長資料</strong><span>Google 表單通報以表單填寫的家長姓名及手機為準；重新同步會更新既有表單通報的這兩欄。表單未填的欄位不會清除既有資料。列印前仍須核對家長聯絡資料。</span></div>
         <div class="callout warning"><strong>列印前確認</strong><span>空白底線代表來源資料未提供，請先補齊或於紙本填寫；衛生局案件編號、通報人、調查及結案欄位保留給承辦人填寫。含個人資料的 PDF 不可放在公開共用資料夾。</span></div>
       </section>
 
-      <section class="manual-section" id="infectious-form" data-keywords="傳染病 通報 表單 範例 Google Apps Script 產生 複製 同步 家長">
-        <div class="section-title"><span>04A</span><div><p>傳染病通報教學</p><h2>直接產生表單範例</h2></div></div>
+      <section class="manual-section" id="infectious-form" data-keywords="傳染病 通報 表單 範例 Google Apps Script 產生 複製 同步 家長 Excel 重複略過 需修正">
+        <div class="section-title"><span>04A</span><div><p>傳染病通報教學</p><h2>建立傳染病通報表單並匯入回覆</h2></div></div>
         <p>以青溪國小表單欄位為基礎，執行範例程式即可在自己的 Google 帳號建立一份空白通報表及回覆試算表，不含任何真實學生資料。手冊可離線閱讀，建立 Google 表單則需要連線及學校核准的帳號。</p>
         <p><a href="assets/create-disease-report-form.gs" download>下載表單產生程式（.gs）</a> · <a href="https://script.google.com/" target="_blank" rel="noopener noreferrer">開啟 Google Apps Script（新視窗）</a></p>
         <ol class="steps">
@@ -134,8 +153,10 @@
           <li><strong>設定校名與欄位</strong><span>將程式開頭 SCHOOL_NAME 改成自己的校名。預設不收集身分證、生日、地址及手機；經校方確認必要性與告知內容後，才將 INCLUDE_SENSITIVE_FIELDS 改為 true。其餘欄位依範例建立；疾病末項已將「選項 8」改為「其他」。</span></li>
           <li><strong>執行並授權</strong><span>儲存，選擇 createDiseaseReportForm 後按「執行」。首次須審閱 Forms、Sheets 所需權限並授權；若學校政策封鎖，請管理員協助，不要繞過限制。每執行一次都會新增一份表單與試算表，請勿連續重複執行。</span></li>
           <li><strong>取得三個網址</strong><span>在「執行記錄」取得表單編輯網址、填答網址與回覆試算表網址。編輯網址僅供承辦人使用。表單預設未發布；先核對欄位、個資告知及填答者權限，再於 Google 表單發布並分享填答網址給家長。</span></li>
-          <li><strong>測試匯入</strong><span>先在測試環境以虛構學生填答；姓名填學生本人，班級例如 4-1，座號填數字。從回覆試算表下載 Microsoft Excel（.xlsx），在系統「傳染病通報」匯入，核對姓名、班級、座號、疾病與日期。不要任意更名範例題目，以免無法辨識欄位；不是每個表單欄位都會自動帶入系統。</span></li>
+          <li><strong>測試匯入</strong><span>先在測試環境建立虛構學生名冊，再用相同資料填答；姓名填學生本人，班級例如 4-1，座號填數字。從回覆試算表下載 Microsoft Excel（.xlsx），到「傳染病通報」的「匯入傳染病通報」區按「選擇檔案」，載入下載的 Excel，核對姓名、班級、座號、疾病與日期。不要任意更名範例題目，以免無法辨識欄位；不是每個表單欄位都會自動帶入系統。</span></li>
           <li><strong>其他學校使用</strong><span>分享本手冊與空白產生程式，讓各校自行建立表單。不要分享含真實回覆的試算表或將原始表單編輯權限開放給不相關人員。</span></li>
+          <li><strong>核對預覽筆數</strong><span>先比對「來源筆數」與試算表回覆數。「可匯入」表示已比對到學生，「重複略過」表示已有相同通報。若有「需修正」的資料，請依預覽列號回查原檔。遇到「找不到學生」或「符合多位學生」，請核對本學期名冊、班級、座號與學生姓名，修正後重新選檔。</span></li>
+          <li><strong>確認匯入並查核</strong><span>核對無誤後按「確認匯入」，系統只寫入「可匯入」的資料。若可匯入為 0 筆，請先查看重複或需修正的原因。完成後到「本學期通報紀錄」核對學生、疾病及通報日期。</span></li>
         </ol>
         <div class="callout warning"><strong>回覆資料不可公開</strong><span>目前系統的 Google 同步以無登入方式下載試算表，不能直接讀取限制存取的回覆表。不要為了同步而把含學生健康或個資的回覆表設為公開或「知道連結即可檢視」；請保留限制存取，改由授權承辦人下載 Excel 匯入。自動同步須待校方核准安全存取方式後再使用。</span></div>
         <div class="callout info"><strong>範例與原表單的差異</strong><span>保留基本資料、八類疾病、症狀、就醫、採檢、請假、安親班、兄弟姊妹及疫苗欄位；新增學生姓名提醒，敏感欄位改為可選設定。不沿用原表單的固定停課天數，返校與防疫說明請由校方依適用規定核定。</span></div>
@@ -156,7 +177,7 @@
       <section class="manual-section" id="reports" data-keywords="報表 日 周 月 學期 視力 待複檢 BMI 傷病分析 統計 連續受傷">
         <div class="section-title"><span>06</span><div><p>決策與追蹤</p><h2>通知與報表</h2></div></div>
         <div class="two-column">
-          <article><h3>傷病報表</h3><ul><li>日、週、月與學期範圍。</li><li>月份、地點、年級、類型與處置分析。</li><li>連續受傷學生與高風險地點警示。</li></ul></article>
+          <article><h3>傷病報表</h3><ul><li>日、週、月、學期與學年度範圍；月報可分別選擇年份及月份。</li><li>報表同時顯示統計區間與最後一筆紀錄日期，避免把整月區間誤認為資料已登錄至月底。</li><li>月報及學年報 Excel 含範本統計、男女統計圖與「系統項目統計」工作表；後者依系統現有地點、部位、傷病分類及處置名稱列出人次。</li><li>連續受傷學生與高風險地點警示。</li></ul></article>
           <article><h3>健康分析</h3><ul><li>視力異常與複檢完成率。</li><li>身高、體重與 BMI 分布。</li><li>未檢、缺漏、重複與異常值檢核。</li></ul></article>
         </div>
         <figure class="screen-figure compact">
@@ -167,10 +188,13 @@
         <div class="callout info"><strong>停止使用或更換系統時完整匯出</strong><span>開啟「傷病報表 → 資料匯出」，選擇學年度後可下載教育局既有傷病格式，或包含身分證、學號、完整班級、生命徵象、處置、追蹤、UUID與異動時間的完整 Excel。匯出後請存放於受控加密磁碟或 NAS；操作人員、時間、格式、筆數及要求編號可於「系統管理 → 稽核紀錄」查閱。</span></div>
       </section>
 
-      <section class="manual-section" id="imports" data-keywords="匯入 匯出 名冊 Excel xls xlsx csv 身高 體重 視力 桃園 學務系統 檢核 預覽">
+      <section class="manual-section" id="imports" data-keywords="匯入 匯出 名冊 Excel xls xlsx xlsm 教育局 csv 身高 體重 視力 桃園 學務系統 檢核 預覽">
         <div class="section-title"><span>07</span><div><p>資料交換</p><h2>名冊與健康資料匯入匯出</h2></div></div>
+        <div class="callout info"><strong>一般匯入</strong><span>先從學務系統匯出「學生基本資料」，開啟「資料匯入 → 學生名冊」，選擇匯出檔和目標學期。先檢核欄位與名單，確認無誤後再匯入。</span></div>
+        <div class="callout info"><strong>歷年傷病紀錄自動分批（1.3.95）</strong><span>選取同校完整原檔後按「執行資料檢核」。系統每 5,000 筆分批處理。核對新增、略過與錯誤筆數，可下載錯誤清單。全選包含畫面前 500 筆以外的可匯入紀錄。確認並驗證密碼後請保持頁面開啟。若中斷，重新選取原檔並檢核，確認勾選範圍後再匯入。內容相同的既有紀錄會略過，資料有異動時請先核對以免重複。</span></div>
+        <div class="callout info"><strong>學期中更換系統</strong><span>可直接使用教育局傷病管理 v0.9.6 的 Excel 原檔（.xlsm），無須轉檔。先在「學生名冊」選擇原檔，核對學期、年級及班級後確認匯入。若初始化時已建立名冊，可直接在「歷年傷病紀錄」選取同一檔案。系統依身分證字號比對檔內學生，按發生日期推算年級。班級與座號來自檔內名冊，請核對後再確認。</span></div>
         <div class="workflow-strip" aria-label="資料匯入流程">
-          <div><b>1</b><strong>選擇檔案</strong><span>.xls、.xlsx 或 .csv</span></div>
+          <div><b>1</b><strong>選擇檔案</strong><span>.xls、.xlsx、.xlsm 或 .csv</span></div>
           <div><b>2</b><strong>欄位辨識</strong><span>確認學期與資料類型</span></div>
           <div><b>3</b><strong>逐列檢核</strong><span>錯誤列不會寫入</span></div>
           <div><b>4</b><strong>勾選資料</strong><span>全選或逐筆選擇</span></div>
@@ -182,7 +206,7 @@
         </figure>
         <div class="two-column">
           <article><h3>學生名冊</h3><p>支援網站 17 欄格式與桃園市學務系統匯出名冊；國小可使用 1–6 年級，國中可使用 7–9 年級，國小國中並存學校可使用 1–9 年級。</p></article>
-          <article><h3>身高體重視力</h3><p>可匯入桃園格式，亦可匯出 14 欄舊式 Excel，畫面明確標示「提供桃園學務系統匯入使用」。</p></article>
+          <article><h3>身高體重視力</h3><p>可匯入桃園格式，亦可匯出 14 欄舊式 Excel，畫面明確標示「提供桃園學務系統匯入使用」。匯出時，無法測量的身高、體重留空；有實測身高時最多保留一位小數。系統內原有的 -8、-9 狀態不變。</p></article>
         </div>
         <div class="callout info"><strong>待確認學生如何判斷</strong><span>同學期重新匯入時，系統會正規化學號、姓名與識別資料，再以班級、座號及學生身分交叉比對；只有新名冊確實缺少的既有學生才會列入待確認。</span></div>
         <div class="callout info"><strong>歷史學生資料</strong><span>舊學期、轉出或畢業學生資料可逐筆勾選成為歷史封存紀錄，不會加入目前在學名冊。</span></div>
@@ -194,14 +218,16 @@
           <div class="feature-row header" role="row"><span>功能</span><span>建議頻率</span><span>操作重點</span></div>
           <div class="feature-row" role="row"><strong>帳號與權限</strong><span>人員異動時</span><span>管理員與護理師使用不同帳號</span></div>
           <div class="feature-row" role="row"><strong>管理員密碼救援</strong><span>唯一管理員忘記密碼時</span><span>只能在安裝主機由 Windows 系統管理員執行</span></div>
-          <div class="feature-row" role="row"><strong>資料備份</strong><span>每日自動、重大操作前</span><span>定期複製至另一顆磁碟或 NAS</span></div>
+          <div class="feature-row" role="row"><strong>資料備份</strong><span>可開關自動排程，重大操作前備份</span><span>可新增最多 10 個本機或外接硬碟位置，NAS 使用獨立傳送工具</span></div>
           <div class="feature-row" role="row"><strong>資料還原</strong><span>僅故障或移轉時</span><span>先預覽範圍並重新驗證密碼</span></div>
           <div class="feature-row" role="row"><strong>學制設定</strong><span>初次安裝或轉換學制時</span><span>國小 1–6 年級、國中 7–9 年級；已畢業歷史班級不阻擋設定</span></div>
           <div class="feature-row" role="row"><strong>感染關聯設定</strong><span>班級位置或共同活動異動時</span><span>由護理人員維護相鄰班級、共用空間及共同活動</span></div>
           <div class="feature-row" role="row"><strong>清除並重新匯入</strong><span>測試完成、正式上線前</span><span>先建立完整可讀備份，再清除學生與業務資料</span></div>
           <div class="feature-row" role="row"><strong>系統更新</strong><span>收到正式更新檔時</span><span>最新版累積更新可一次升級，不必逐版安裝</span></div>
-          <div class="feature-row" role="row"><strong>線上版本提示</strong><span>管理員查看新版時</span><span>上方顯示已取得的線上版本；在「系統更新」頁點擊上方版本按鈕，可立即重新查詢並查看檢查結果。線上查詢不會自動安裝更新。</span></div>
+          <div class="feature-row" role="row"><strong>線上版本提示</strong><span>管理員查看新版時</span><span>上方顯示已取得的線上版本；進入「系統更新」後點擊上方版本按鈕，可立即重新查詢並查看檢查結果。線上查詢不會自動安裝更新。</span></div>
         </div>
+        <div class="callout info"><strong>本機、外接硬碟與測試主機</strong><span>在「資料備份與還原」按「新增備份位置」，每個位置可選「本機磁碟」或「外接硬碟／USB」，填入例如 D:\SHIS-Backup、E:\SHIS-Backup，逐一測試寫入並儲存。外接硬碟須接到 SHIS 主機；系統不接受網路芳鄰、NAS 或網路磁碟機。某個位置失敗時，其他位置仍會執行。測試主機可關閉「啟用自動備份」後儲存；既有本機設定與檔案會保留，仍可手動備份。各位置的每日備份及 Excel 都依保留天數清理。</span></div>
+        <div class="callout info"><strong>NAS 每日新增檔案傳送工具</strong><span>系統先備份到本機，再由獨立工具傳送至 NAS。備份頁提供工具下載，離線手冊也附有 NAS 傳送工具 ZIP。在實際備份主機解壓縮後，先以 Inspect-Transfer.cmd 查看舊設定，再以 Setup.cmd 設定本機來源、NAS 目的地、帳號與時間；時間安排在系統備份完成之後。Run-Now.cmd 可立即傳送，Show-Result.cmd 可查看結果。工具只新增檔案，不覆寫同名檔案、不刪除 NAS 舊檔。</span></div>
         <figure class="screen-figure compact">
           <img src="assets/screenshots/06-system-update.png" alt="系統更新畫面的更新檔上傳區與更新紀錄操作">
           <figcaption>套用更新前會先驗證簽章並備份資料；程式更新不覆蓋 PostgreSQL 學生與健康資料。</figcaption>
@@ -227,6 +253,7 @@
           <article><h3>會保留</h3><p>學校與學期設定、管理員與護理師帳號權限、系統代碼、備份排程、更新紀錄及獨立稽核紀錄。</p></article>
         </div>
         <div class="callout info"><strong>國小畢業資料判斷</strong><span>國小學制只允許目前在學名冊使用 1–6 年級。已畢業學生及七年級以上的歷史班級會保留，不會阻擋學制設定；若仍有在學或留校狀態的超齡學生，請先完成畢業封存。</span></div>
+        <div class="callout info"><strong>國中與並存名冊的入學年</strong><span>名冊提供年級時，入學年可以留空：國小按「目標學年度－年級＋1」、國中 7–9 年級按「目標學年度－年級＋7」推算。國小國中並存時請明確提供年級；國中學制只有入學年時，以七年級為起點反推。若變更國中設定被 1、2 年級在學學生阻擋，表示設定未儲存，請先核對既有名冊，勿直接刪除或畢業封存來繞過檢核。</span></div>
         <div class="callout info"><strong>感染關聯設定的新位置</strong><span>由護理人員進入「傷病與追蹤 → 感染關聯設定」，維護相鄰教室、共用空間或固定共同活動的班級。此功能已不放在學校基本設定，既有關聯資料不需重新建立。</span></div>
         <div class="callout warning"><strong>唯一管理員忘記密碼</strong><span>請到安裝主機的 Windows 開始功能表，開啟「SHIS Local 管理員密碼救援」。接受 UAC 管理員授權後，輸入管理員帳號、指定確認文字及兩次臨時新密碼。系統會暫停網站服務、建立並驗證完整資料庫備份、重設密碼、撤銷全部既有登入，再恢復服務；首次登入會強制修改正式密碼。</span></div>
       </section>
@@ -293,10 +320,34 @@
         <div class="section-title"><span>11</span><div><p>Release Notes</p><h2>版本更新紀錄</h2></div></div>
         <div class="feature-table" role="table" aria-label="版本更新內容">
           <div class="feature-row header" role="row"><span>版本</span><span>加入或修改的功能</span><span>資料影響</span></div>
-          <div class="feature-row" role="row"><strong>1.3.53</strong><span>系統更新頁的上方版本按鈕可手動重新查詢，顯示查詢中、已檢查或查詢失敗，並同步更新頁面結果。</span><span>僅查詢公開版本資訊；不下載、不安裝，也不修改學生資料。</span></div>
-          <div class="feature-row" role="row"><strong>1.3.52</strong><span>側欄「協作平台」連結改名為「健康資訊系統網站」，連至同一網站並在新分頁開啟。</span><span>不修改學生資料或資料庫結構。</span></div>
-          <div class="feature-row" role="row"><strong>1.3.51</strong><span>側欄新增健康資訊系統協作平台首頁連結，方便查閱公告與下載資訊。</span><span>不修改學生資料或資料庫結構。</span></div>
-          <div class="feature-row" role="row"><strong>1.3.50</strong><span>線上版本資訊取得失敗後改為約五分鐘重試；成功後維持每日檢查。</span><span>不修改學生資料或資料庫結構；查詢失敗不影響日常使用。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.96</strong><span>修正其他地點的儲存，新增地點按鈕顯示地標加號和文字。</span><span>經典介面支援儲存並登錄下一位。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.95</strong><span>歷年傷病紀錄自動分批、略過相同紀錄。</span><span>中斷後重新檢核再匯入，可下載錯誤清單。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.94</strong><span>新 UI 可取消選生，分類、處置、生命徵象與備註直接展開。</span><span>按側欄圖釘即可將常用功能放在「釘選工具」。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.93</strong><span>完整安裝檔內含 Visual C++ x64 執行階段。</span><span>在主機直接開啟 http://localhost:3000/，首次安裝會進入初始化頁。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.90</strong><span>經典 UI 傷病登錄改用單頁選班及多欄學生名單。</span><span>選班後點座號與姓名，直接進入經典登錄表單。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.89</strong><span>經典 UI 與新 UI BETA 的頂部全域搜尋可直接進入傷病登錄。</span><span>有登錄權限時，輸入 505 開啟該班名單，50501 唯一符合時開啟該生的傷病登錄表單。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.88</strong><span>兩種介面的頂部全域搜尋都能直接開啟班級名單或學生資料。</span><span>輸入 505 查五年五班，50501 查該班 1 號，按 Enter 或點放大鏡送出。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.87</strong><span>新 UI BETA 傷病登錄改為單頁選班，搜尋欄只顯示一層焦點框。</span><span>選班後直接點學生，按「清除選擇」可重選。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.86</strong><span>三碼查班級，五碼查座號。新 UI BETA 可從頂部搜尋結果開啟健康檔案或傷病登錄。</span><span>使用「儲存並登錄下一位」連續處理同班學生。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.85</strong><span>再次點選側邊欄「傷病登錄」可重選學生。</span><span>有未儲存的紀錄時，按「取消」保留輸入，確認後才返回選人畫面。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.84</strong><span>傷病登錄可點班級查看名單，名冊匯入新增學務系統與教育局原檔說明。</span><span>已安裝 1.3.83 的主機可直接套用 1.3.84 累積更新檔。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.83</strong><span>新增可選用的新版介面及全域開關。</span><span>使用頂部工具列切換。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.82</strong><span>可直接讀取教育局傷病管理 .xlsm 原檔。</span><span>先匯入名冊，再匯入歷年傷病紀錄。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.81</strong><span>傷病登錄的快速選擇學生保持展開。學生健康基本資料可分別新增或修改本學期的身高體重與視力。</span><span>可繼續使用既有批次匯入功能。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.80</strong><span>集中版移除多餘空方框，選項按文字寬度排列，縮小表單留白與間距，減少上下捲動；保留選中勾號與獨立字級。</span><span>只調整版面，不新增資料庫 migration，不修改學生與健康資料。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.79</strong><span>系統備份選項限本機與外接硬碟／USB，阻擋網路路徑；加入 NAS 工具下載與設定說明。</span><span>保留多路徑與自動備份開關；NAS 改由獨立工具傳送，舊網路位置不再列入系統備份。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.78</strong><span>備份可設定最多 10 個本機、網路磁碟機或 NAS 路徑；新增自動備份開關，供測試主機停用。</span><span>各位置獨立執行；關閉後保留設定，重新載入與重啟不會自動開啟。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.77</strong><span>新增舒適／集中版面切換，字級獨立調整；集中版縮減留白、整理欄位並收合搜尋與學籍明細。</span><span>僅新增帳號版面偏好欄位；保留未儲存表單、重要健康警示及既有學生與傷病紀錄。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.76</strong><span>支援直接匯入流感系統學生接種紀錄，讀取全校表、核對班級座號與姓名，並轉換民國日期。</span><span>先預覽再確認；保留家長意願，未接種備註不視為接種證明。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.75</strong><span>修正國中與國小國中並存名冊的入學年推算；國中學制只有入學年時，正確反推 7–9 年級。</span><span>不自動更動既有學生資料；已誤匯入的名冊須核對後重新匯入。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.74</strong><span>流感接種結果登錄只需填寫接種日期；個別、批次登錄及新版匯入範本不再要求醫療院所。舊格式匯入檔仍可讀取，附件14的承攬醫療院所欄位維持原樣。</span><span>既有院所資料保留；新增資料庫檢核調整，不變更學生資料。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.71</strong><span>接種當日班級名單的批次登錄新增校外已接種、本年度未接種及恢復尚未登錄，保留校內已接種與當日暫緩。接種須填日期與醫療院所；暫緩或未接種須填原因。變更前仍需預覽確認。</span><span>恢復尚未登錄會清除施打相關欄位，家長意願不變；已接種學生須個別修正，不納入批次勾選。不修改資料庫格式。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.63</strong><span>傷病月報與學年報 Excel 加寬數值欄與觀察時間欄，避免總計顯示為 ###。</span><span>延續 1.3.62 的月份下拉選擇、最後紀錄日期標示與依系統項目統計。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.54</strong><span>學生基本資料支援跨學期、轉出與封存搜尋，以及身分證字號精確查詢；新增重複時明確提示衝突欄位與既有狀態。</span><span>查詢唯讀；不變更學生主檔或資料庫結構。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.53</strong><span>在「系統更新」頁點擊上方版本按鈕可手動重新查詢，顯示查詢中、已檢查或查詢失敗，並同步更新頁面結果。</span><span>只查詢公開版本資訊；不下載、不安裝，也不修改學生資料。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.52</strong><span>側欄連結名稱改為「健康資訊系統網站」，開啟同一協作平台首頁。</span><span>不修改學生資料或資料庫結構。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.51</strong><span>側欄新增健康資訊系統協作平台首頁連結。</span><span>不修改學生資料或資料庫結構。</span></div>
+          <div class="feature-row" role="row"><strong>1.3.50</strong><span>線上版本資訊失敗後約五分鐘重試，成功後維持每日檢查。</span><span>不修改學生資料或資料庫結構。</span></div>
           <div class="feature-row" role="row"><strong>1.3.5</strong><span>修正每日自動備份排程狀態回填；停用改為必須輸入指定確認文字，避免調整路徑或時間時誤停用。</span><span>API 回傳資料庫實際保存的啟用狀態；不修改既有備份檔或業務資料。</span></div>
           <div class="feature-row" role="row"><strong>1.3.4</strong><span>新增網頁版主機完整移轉，可串流下載、8 MB 分段上傳及中斷續傳，不受 128 MB 限制。</span><span>匯入前重新驗證；SYSTEM 背景程序先備份、失敗回復、健康檢查並留下稽核紀錄。</span></div>
           <div class="feature-row" role="row"><strong>1.3.3</strong><span>主機移轉 V2.2 支援免輸入密碼的完整資料庫及來源資料金鑰移轉，不受瀏覽器檔案大小限制。</span><span>匯入前備份目的主機資料庫與設定；失敗自動回復，成功須通過 API、Web 與 Gateway 健康檢查。</span></div>
